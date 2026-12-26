@@ -1,16 +1,23 @@
 {
   "timezone": "Europe/Kyiv",
-  "updated": "2026-12-26 06:08:33",
+  "updated": "2026-12-26 12:57:02",
   "source": "reserve",
   "today": {
     "date": "26.12.2026",
     "groups": {
-      "1.1": [],
-      "2.1": [],
+      "1.1": [
+        "14:30-17:30"
+      ],
+      "2.1": [
+        "14:30-17:30"
+      ],
       "3.1": [],
       "4.1": [],
       "5.1": [],
-      "6.1": [],
+      "6.1": [
+        "17:00-20:00",
+        "20:30-24:00"
+      ],
       "1.2": [],
       "2.2": [],
       "3.2": [],
@@ -19,12 +26,12 @@
       "6.2": []
     },
     "statuses": {
-      "1.1": "WaitingForSchedule",
-      "2.1": "WaitingForSchedule",
-      "3.1": "WaitingForSchedule",
-      "4.1": "WaitingForSchedule",
-      "5.1": "WaitingForSchedule",
-      "6.1": "WaitingForSchedule",
+      "1.1": "ScheduleApplies",
+      "2.1": "ScheduleApplies",
+      "3.1": "ScheduleApplies",
+      "4.1": "ScheduleApplies",
+      "5.1": "ScheduleApplies",
+      "6.1": "ScheduleApplies",
       "1.2": null,
       "2.2": null,
       "3.2": null,
